@@ -38,16 +38,15 @@ Here is a small example for highlighting Python code:
     from pygments.lexers import PythonLexer
     from pygments.formatters import HtmlFormatter
 
-    code = 'print "Hello World"'
+    code = 'print("Hello World")'
     print(highlight(code, PythonLexer(), HtmlFormatter()))
 
 which prints something like this:
 
 .. sourcecode:: html
 
-    <div class="highlight">
-    <pre><span class="k">print</span> <span class="s">&quot;Hello World&quot;</span></pre>
-    </div>
+    <div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">"Hello World"</span><span class="p">)</span>
+    </pre></div>
 
 As you can see, Pygments uses CSS classes (by default, but you can change that)
 instead of inline styles in order to avoid outputting redundant style information over
@@ -63,8 +62,8 @@ the output may look like this:
 
 .. sourcecode:: css
 
-    .highlight .k { color: #AA22FF; font-weight: bold }
-    .highlight .s { color: #BB4444 }
+    .highlight .nb { color: #008000 } /* Name.Builtin */
+    .highlight .s2 { color: #BA2121 } /* Literal.String.Double */
     ...
 
 

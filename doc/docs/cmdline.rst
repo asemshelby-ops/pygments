@@ -8,7 +8,7 @@ You can use Pygments from the shell, provided you installed the
 :program:`pygmentize` script::
 
     $ pygmentize test.py
-    print "Hello World"
+    print("Hello World")
 
 will print the file ``test.py`` to standard output, using the Python lexer
 (inferred from the file name extension) and the terminal formatter (because
@@ -29,9 +29,9 @@ noticeable difference between color formatters for 256 and 16 million colors.
 Here's the process of how it detects the maximum number of colors
 supported by your terminal. If the ``COLORTERM`` environment variable is set to
 either ``truecolor`` or ``24bit``, it will use a 16 million color representation
-(like ``terminal16m``). Next, it will try to find ``256`` is anywhere in the
+(like ``terminal16m``). Next, it will try to find ``256`` anywhere in the
 environment variable ``TERM``, which it will use a 256-color representation
-(such as ``terminal256``).  When neither of those are found, it falls back to a
+(such as ``terminal256``).  When neither of those are found, it falls back to
 the 16 color representation (like ``terminal``).
 
 If you want HTML output::
@@ -119,7 +119,7 @@ The ``-N`` option guesses a lexer name for a given filename, so that ::
 will print out ``python``.  It won't highlight anything yet.  If no specific
 lexer is known for that filename, ``text`` is printed.
 
-Additionally, there is the ``-C`` option, which is just like like ``-N``, except
+Additionally, there is the ``-C`` option, which is just like ``-N``, except
 that it prints out a lexer name based solely on a given content from standard
 input.
 
