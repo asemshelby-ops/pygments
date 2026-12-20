@@ -200,6 +200,8 @@ def test_H_opt():
     assert 'raiseonerror' in o
     e = check_failure('-H', 'lexer', 'foobar')
     assert 'not found' in e
+    h = check_success('-h')
+    assert '-H TYPE NAME' in h
 
 
 def test_S_opt():
